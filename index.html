@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vicky Lee Clothing Collection | Assin Foso</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --text: #ffffff;
+      --accent: #ff69b4; /* Pink for highlights - change as needed */
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('your-hero-image.jpg'); /* Add a nice background image */
+      background-size: cover;
+    }
+    h1 { margin: 0; font-size: 3rem; color: var(--accent); }
+    .contact { font-size: 1.2rem; margin: 1rem 0; }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .product-card {
+      background: #111;
+      border-radius: 12px;
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .product-card:hover { transform: scale(1.05); }
+    .product-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+    .price { font-size: 1.5rem; color: var(--accent); margin: 0.5rem 0; }
+    button {
+      background: var(--accent);
+      color: black;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      border-radius: 50px;
+      cursor: pointer;
+      margin: 1rem 0;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #111;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vicky Lee Clothing Collection</h1>
+    <p class="contact">Assin Foso Sawmills • Contact: 0553041027</p>
+    <p>Online Orders Available • Special Offers & Discounts!</p>
+  </header>
+
+  <section class="products">
+    <!-- Add your product images here - upload to free host like imgur or your own -->
+    <div class="product-card">
+      <img src="https://example.com/red-wig.jpg" alt="Red Lace Wig"/>
+      <h2>Red Hot Lace Wig</h2>
+      <p class="price">GHS 450</p>
+      <button onclick="alert('Order via WhatsApp: 0553041027')">Order Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="https://example.com/blonde-bob.jpg" alt="Blonde Bob Wig"/>
+      <h2>Blonde Short Bob</h2>
+      <p class="price">GHS 380</p>
+      <button onclick="alert('Order via WhatsApp: 0553041027')">Order Now</button>
+    </div>
+
+    <!-- Add 10-20 more cards for your wigs, bodysuits, bags, perfumes, etc. -->
+
+    <div class="product-card">
+      <img src="https://example.com/handbag.jpg" alt="Luxury Handbag"/>
+      <h2>Designer Handbag</h2>
+      <p class="price">GHS 650</p>
+      <button onclick="alert('Order via WhatsApp: 0553041027')">Order Now</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>Follow us: TikTok @Ohemaavickybaee | Instagram @Ohemaaaabbae8</p>
+    <p>&copy; 2026 Vicky Lee Clothing Collection • Assin Foso, Ghana</p>
+  </footer>
+
+</body>
+</html>
